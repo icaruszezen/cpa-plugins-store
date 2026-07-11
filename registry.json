@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "plugins": [
+    {
+      "id": "codex-quota-scheduler",
+      "name": "Codex Quota Scheduler",
+      "description": "Optimizes Codex account scheduling in CPA with quota-aware Fill First ordering, reset probing, and a Management-key-gated bilingual UI.",
+      "author": "Jeffery",
+      "version": "0.1.5",
+      "repository": "https://github.com/icaruszezen/cpa-plugin-codex-quota-scheduler",
+      "homepage": "https://github.com/icaruszezen/cpa-plugin-codex-quota-scheduler",
+      "license": "MIT",
+      "tags": ["Scheduler", "Management", "Codex"]
+    }
+  ]
+}
