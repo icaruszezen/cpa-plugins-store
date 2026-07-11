@@ -11,6 +11,17 @@
       "homepage": "https://github.com/icaruszezen/cpa-plugin-codex-quota-scheduler",
       "license": "MIT",
       "tags": ["Scheduler", "Management", "Codex"]
+    },
+    {
+      "id": "thinking-guard",
+      "name": "Thinking Guard",
+      "description": "Rejects CPA requests whose thinking/reasoning level is not allowed for a configured model, before account selection and upstream calls.",
+      "author": "icaruszezen",
+      "version": "0.0.1",
+      "repository": "https://github.com/icaruszezen/cpa-plugin-thinking-guard",
+      "homepage": "https://github.com/icaruszezen/cpa-plugin-thinking-guard",
+      "license": "MIT",
+      "tags": ["Router", "Management", "Thinking"]
     }
   ]
 }

@@ -35,6 +35,7 @@ https://raw.githubusercontent.com/icaruszezen/cpa-plugins-store/main/registry.js
 | ID | Repository |
 | --- | --- |
 | `codex-quota-scheduler` | [icaruszezen/cpa-plugin-codex-quota-scheduler](https://github.com/icaruszezen/cpa-plugin-codex-quota-scheduler) |
+| `thinking-guard` | [icaruszezen/cpa-plugin-thinking-guard](https://github.com/icaruszezen/cpa-plugin-thinking-guard) |
 
 ## Registry Format
 
